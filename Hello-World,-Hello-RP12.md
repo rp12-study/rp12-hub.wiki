@@ -28,8 +28,7 @@
     * Paper Review - [Link](https://github.com/nuxlear/STROTSS-keras/blob/master/docs/paper_short_review.pdf)
     * Milestones - [Link](https://github.com/nuxlear/STROTSS-keras/milestones?direction=asc&sort=title&state=open)
 
-  * [김의연](https://github.com/Euiyeon-Kim) - [DLOW: Domain Flow for Adaptation and Generalization]
-(https://arxiv.org/pdf/1812.05418.pdf)
+  * [김의연](https://github.com/Euiyeon-Kim) - [DLOW: Domain Flow for Adaptation and Generalization](https://arxiv.org/pdf/1812.05418.pdf)
     * Paper Review - [Link](https://github.com/Euiyeon-Kim/DLOW-Pytorch/blob/master/paper_review/DLOW.pdf)
     * Milestones - [Link](https://github.com/Euiyeon-Kim/DLOW-Pytorch/milestones?direction=asc&sort=title&state=open)
 
