@@ -1,4 +1,4 @@
-* Members - Paper Review & Reproduce Milestones
+# Paper Review & Reproduce Milestones
   * [이승현 - Variational Information Distillation for Knowledge Transfer](http://openaccess.thecvf.com/content_CVPR_2019/papers/Ahn_Variational_Information_Distillation_for_Knowledge_Transfer_CVPR_2019_paper.pdf)
 
     * Paper Review - [Link](https://github.com/sseung0703/Variational_Information_Distillation/blob/master/docs/VID_review.pdf)
