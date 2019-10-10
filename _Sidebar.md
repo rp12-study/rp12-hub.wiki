@@ -1,7 +1,7 @@
 # Home
 ### [Home](Home)	 
 # Pytorch team meeting
- [19.09 ~ 19.10](19.09 ~ 19.10)
+ [19.09 ~ 19.10](19.09~19.10)
 
  [19.10 ~ 19.11](Pytorch-Team-meeting)
 
